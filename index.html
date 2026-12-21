@@ -88,7 +88,7 @@ header.top.scrolled{border-color:var(--line)}
 .gate-frame{position:absolute;inset:0;border-radius:var(--arch);background:var(--violet);padding:16px;box-shadow:0 40px 80px -40px rgba(38,26,102,.55)}
 .gate-frame::before{content:"";position:absolute;inset:6px;border-radius:var(--arch);border:2px solid rgba(239,95,24,.55);pointer-events:none}
 .gate-view{position:relative;height:100%;border-radius:var(--arch);overflow:hidden;background:#FFD9BF}
-.gate-view svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.gate-view svg.scene,.gate-view img.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .door{position:absolute;top:0;bottom:0;width:50%;background:var(--violet-2);transition:transform 1.5s cubic-bezier(.7,0,.2,1) .35s;z-index:2}
 .door::after{content:"";position:absolute;inset:18px;border:2px solid rgba(255,255,255,.14);border-radius:6px}
 .door.l{left:0;transform-origin:left;border-right:1px solid rgba(0,0,0,.25)}
@@ -439,19 +439,7 @@ dialog.detail{background:linear-gradient(160deg,#FFFFFF,#F6F1FD)}
       <span class="crest"></span>
       <div class="gate-frame">
         <div class="gate-view">
-          <svg class="scene" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
-            <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB98F"/><stop offset=".55" stop-color="#FFE3CF"/><stop offset="1" stop-color="#FBF7F2"/></linearGradient></defs>
-            <rect width="400" height="500" fill="url(#sky)"/>
-            <circle cx="200" cy="230" r="62" fill="#EF5F18"/>
-            <path d="M0 300 Q90 255 180 290 T400 270 V500 H0Z" fill="#C9BEF0"/>
-            <path d="M0 335 Q120 300 240 330 T400 320 V500 H0Z" fill="#8F7FD6"/>
-            <path d="M0 380 L400 360 V500 H0Z" fill="#3A2C86"/>
-            <g stroke="#EF5F18" stroke-width="2" fill="none" opacity=".9">
-              <path d="M200 500 L196 372"/><path d="M40 500 L150 376"/><path d="M360 500 L252 372"/><path d="M0 440 L400 420"/>
-            </g>
-            <g fill="#FBF7F2"><rect x="112" y="350" width="6" height="22"/><rect x="270" y="346" width="6" height="22"/></g>
-            <g fill="#261A66"><path d="M300 300 q6-28 12 0z"/><rect x="305" y="298" width="2" height="12"/><path d="M76 296 q7-34 14 0z"/><rect x="82" y="294" width="2" height="14"/></g>
-          </svg>
+          <img class="scene" src="https://d8j0ntlcm91z4.cloudfront.net/user_3EfGSKbN0Ql0da6rQ9DyrgmfqVx/hf_20261221_115358_72ad648d-1e02-40d4-8ccf-58f377f4554a.81022e6bd4da2b019af7aace17332158fb2b54da68df395bfc84cc65764404cc.png" alt="The Kakatiya Kala Thoranam gateway in Warangal at sunrise">
           <div class="door l"></div><div class="door r"></div>
         </div>
       </div>
