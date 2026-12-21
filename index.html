@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thorana Estates · Verified property in Warangal and Hyderabad</title>
+<meta name="description" content="Thorana Estates helps families and companies buy verified land and homes in Warangal and Hyderabad. Every listing passes a 12-point legal check. Open-book pricing. Since 1999.">
+<meta property="og:title" content="Thorana Estates · The gateway to property you can trust">
+<meta property="og:description" content="Verified land and homes in Warangal and Hyderabad. See everything before you pay. Since 1999.">
+<meta property="og:image" content="https://thoranaestates.in/img/icon.png">
+<meta name="theme-color" content="#261A66">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:TeSerif;src:url(fonts/noto-serif-telugu-telugu-600-normal.woff2) format('woff2');font-weight:400 700;unicode-range:U+0C00-0C7F;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:TeSans;src:url(fonts/noto-sans-telugu-telugu-400-normal.woff2) format('woff2');font-weight:400 500;unicode-range:U+0C00-0C7F;font-display:swap}
+@font-face{font-family:TeSans;src:url(fonts/noto-sans-telugu-telugu-600-normal.woff2) format('woff2');font-weight:600 700;unicode-range:U+0C00-0C7F;font-display:swap}
+
+:root{
+  --violet:#261A66; --violet-deep:#1A1248; --violet-2:#3A2C86;
+  --orange:#EF5F18; --orange-ink:#C2490D; --orange-soft:#FF9A66; --peach:#FDE7DA;
+  --cream:#FBF7F2; --lilac:#F4F1FA; --lavender:#EEEAFB; --line:#E4DEF2;
+  --ink:#261A66; --muted:#5B5487;
+  --serif:Fraunces,TeSerif,Georgia,serif; --sans:Inter,TeSans,system-ui,-apple-system,sans-serif;
+  --arch:999px 999px 18px 18px;
+  --wrap:1180px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;letter-spacing:-.015em}
+h2{font-size:clamp(34px,4.6vw,56px)}
+.lede{font-size:19px;color:var(--muted);max-width:60ch}
+.te{font-family:var(--serif);color:var(--orange-ink)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:15px 24px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 8px 24px -8px rgba(239,95,24,.6)}
+.btn-primary:hover{background:#E0520D;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--violet);box-shadow:inset 0 0 0 2px var(--violet)}
+.btn-ghost:hover{background:var(--violet);color:#fff}
+.on-dark .btn-ghost{color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+.on-dark .btn-ghost:hover{background:#fff;color:var(--violet)}
+
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(251,247,242,.86);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.top.scrolled{border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:38px;height:38px}
+.brand b{font-family:var(--serif);font-size:21px;letter-spacing:.14em;font-weight:600}
+.brand small{display:block;font-size:11px;color:var(--orange-ink);letter-spacing:.08em;margin-top:-3px}
+.nav ul{display:flex;gap:30px;list-style:none;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;font-size:15px;color:var(--muted)}
+.nav ul a:hover{color:var(--violet)}
+.nav .btn{padding:11px 18px;font-size:15px}
+@media (max-width:860px){.nav ul{display:none}}
+
+/* hero */
+.hero{padding:56px 0 40px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,84px);margin:18px 0 22px}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--orange-ink)}
+.since{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:14px;color:var(--violet);background:var(--lavender);padding:7px 14px 7px 8px;border-radius:999px}
+.since i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--orange);color:#fff;font-style:normal;font-size:12px}
+.hero .te-line{font-size:22px;margin:-6px 0 26px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.proof{display:flex;flex-wrap:wrap;gap:28px;margin-top:40px;padding-top:26px;border-top:1px solid var(--line)}
+.proof div{min-width:120px}
+.proof strong{display:block;font-family:var(--serif);font-size:30px;font-weight:600;line-height:1}
+.proof span{font-size:14px;color:var(--muted)}
+
+/* the gateway window */
+.gate{position:relative;aspect-ratio:4/5;max-width:500px;justify-self:end;width:100%}
+.gate-frame{position:absolute;inset:0;border-radius:var(--arch);background:var(--violet);padding:16px;box-shadow:0 40px 80px -40px rgba(38,26,102,.55)}
+.gate-frame::before{content:"";position:absolute;inset:6px;border-radius:var(--arch);border:2px solid rgba(239,95,24,.55);pointer-events:none}
+.gate-view{position:relative;height:100%;border-radius:var(--arch);overflow:hidden;background:#FFD9BF}
+.gate-view svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.door{position:absolute;top:0;bottom:0;width:50%;background:var(--violet-2);transition:transform 1.5s cubic-bezier(.7,0,.2,1) .35s;z-index:2}
+.door::after{content:"";position:absolute;inset:18px;border:2px solid rgba(255,255,255,.14);border-radius:6px}
+.door.l{left:0;transform-origin:left;border-right:1px solid rgba(0,0,0,.25)}
+.door.r{right:0;transform-origin:right}
+.opened .door.l{transform:perspective(900px) rotateY(-96deg)}
+.opened .door.r{transform:perspective(900px) rotateY(96deg)}
+.seal{position:absolute;z-index:3;left:-26px;bottom:56px;background:#fff;border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 40px -18px rgba(38,26,102,.45);opacity:0;transform:translateY(16px);transition:all .7s ease 1.6s}
+.opened .seal{opacity:1;transform:none}
+.seal .tick{width:40px;height:40px;border-radius:50%;background:var(--orange);display:grid;place-items:center;color:#fff}
+.seal b{display:block;font-size:15px}
+.seal span{font-size:13px;color:var(--muted)}
+.crest{position:absolute;z-index:3;top:-14px;left:50%;width:30px;height:30px;background:var(--orange);transform:translateX(-50%) rotate(45deg);border-radius:4px}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.gate{justify-self:center;max-width:380px;margin-top:10px}.seal{left:-8px}}
+
+/* fear strip */
+.fears{background:var(--violet);color:#fff;padding:84px 0;position:relative;overflow:hidden}
+.fears h2{max-width:16ch}
+.fears .lede{color:#CFC8F2}
+.fear-list{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.16)}
+.fear-list li{list-style:none;padding:28px 28px 8px 0}
+.fear-list li+li{padding-left:28px;border-left:1px solid rgba(255,255,255,.16)}
+.fear-list q{display:block;font-family:var(--serif);font-size:23px;line-height:1.3;color:#fff;quotes:"“" "”"}
+.fear-list p{margin-top:14px;color:#D9D3F7;font-size:16px}
+.fear-list p b{color:var(--orange-soft)}
+.fears .pattern{position:absolute;right:-80px;top:-60px;width:420px;opacity:.07}
+@media (max-width:820px){.fear-list{grid-template-columns:1fr}.fear-list li+li{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.16)}}
+
+/* catalogue */
+.cat{padding:96px 0 80px}
+.cat-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.cat-head .lede{margin-top:14px}
+.toolbar{margin:36px 0 30px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:0;background:#fff;color:var(--violet);padding:10px 16px;border-radius:999px;font-weight:500;font-size:15px;box-shadow:inset 0 0 0 1.5px var(--line);transition:all .2s}
+.chip:hover{box-shadow:inset 0 0 0 1.5px var(--violet)}
+.chip[aria-pressed=true]{background:var(--violet);color:#fff;box-shadow:none}
+.chip .n{opacity:.55;margin-left:4px;font-size:13px}
+.search{position:relative}
+.search input{font:inherit;font-size:15px;border:0;border-radius:999px;background:#fff;padding:11px 16px 11px 42px;width:260px;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--ink)}
+.search input:focus{outline:none;box-shadow:inset 0 0 0 2px var(--orange)}
+.search svg{position:absolute;left:15px;top:50%;width:17px;height:17px;transform:translateY(-50%);color:var(--muted)}
+.sample-note{display:flex;gap:10px;align-items:flex-start;background:var(--peach);border-radius:14px;padding:12px 16px;font-size:14px;color:#7A3410;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:28px}
+.card{position:relative;background:#fff;border-radius:var(--arch);padding:12px 12px 22px;text-align:left;border:0;color:inherit;width:100%;box-shadow:0 1px 0 var(--line),0 24px 40px -34px rgba(38,26,102,.5);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.card:hover{transform:translateY(-6px);box-shadow:0 1px 0 var(--line),0 36px 60px -30px rgba(38,26,102,.45)}
+.card .media{position:relative;aspect-ratio:1/1;border-radius:var(--arch);overflow:hidden;background:var(--lavender)}
+.card .media svg{width:100%;height:100%;display:block;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.card:hover .media svg{transform:scale(1.06)}
+.card .ring{position:absolute;inset:0;border-radius:var(--arch);box-shadow:inset 0 0 0 0 var(--orange);transition:box-shadow .4s;pointer-events:none}
+.card:hover .ring{box-shadow:inset 0 0 0 4px var(--orange)}
+.badge-v{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.94);color:var(--violet);font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px;white-space:nowrap}
+.badge-v i{width:18px;height:18px;border-radius:50%;background:var(--orange);display:grid;place-items:center;color:#fff;font-style:normal;font-size:11px}
+.tag-sample{display:inline-block;vertical-align:middle;margin-left:6px;background:var(--lavender);color:var(--violet);font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px}
+.card h3{font-size:22px;margin:18px 10px 4px}
+.card .where{margin:0 10px;color:var(--muted);font-size:15px}
+.card .facts{display:flex;justify-content:space-between;align-items:baseline;margin:16px 10px 0;padding-top:14px;border-top:1px dashed var(--line)}
+.card .price{font-family:var(--serif);font-size:24px;font-weight:600}
+.card .size{font-size:14px;color:var(--muted)}
+.card .open{position:absolute;right:20px;bottom:-16px;width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;box-shadow:0 10px 20px -8px rgba(239,95,24,.7);transform:scale(.6);opacity:0;transition:all .35s cubic-bezier(.2,.8,.2,1)}
+.card:hover .open,.card:focus-visible .open{transform:none;opacity:1}
+.card .open svg{width:20px;height:20px}
+.empty{grid-column:1/-1;text-align:center;padding:50px 20px;background:var(--lilac);border-radius:24px}
+.empty h3{font-size:24px;margin-bottom:8px}
+.grid.reveal .card{opacity:0;transform:translateY(30px) scale(.97)}
+.grid.reveal.in .card{opacity:1;transform:none;transition:opacity .7s ease var(--d),transform .9s cubic-bezier(.2,.8,.2,1) var(--d)}
+
+/* detail */
+dialog.detail{border:0;padding:0;width:min(980px,94vw);max-height:92vh;border-radius:28px;background:var(--cream);color:var(--ink);box-shadow:0 60px 120px -40px rgba(26,18,72,.7)}
+dialog.detail::backdrop{background:rgba(26,18,72,.62);backdrop-filter:blur(4px)}
+dialog.detail[open]{animation:pop .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(40px) scale(.96)}}
+.d-grid{display:grid;grid-template-columns:.9fr 1.1fr;max-height:92vh}
+.d-media{background:var(--violet);padding:22px;position:relative}
+.d-media .arch{border-radius:var(--arch);overflow:hidden;aspect-ratio:4/5}
+.d-media .arch svg{width:100%;height:100%}
+.d-cap{display:flex;gap:14px;align-items:center;color:#fff;margin-top:22px;padding:0 6px}.d-cap svg{width:44px;height:44px;flex:none}.d-cap b{display:block;font-family:var(--serif);font-size:18px;font-weight:600}.d-cap span{font-size:14px;color:#CFC8F2}
+.d-body{padding:34px 34px 30px;overflow:auto}
+.d-body h3{font-size:34px;margin:8px 0 4px}
+.d-close{position:absolute;top:14px;right:14px;z-index:3;width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:var(--violet);display:grid;place-items:center;box-shadow:0 6px 16px -6px rgba(0,0,0,.3)}
+.d-kind{font-size:14px;font-weight:600;color:var(--orange-ink)}
+.d-where{color:var(--muted)}
+.d-highlights{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.d-highlights span{background:var(--lavender);padding:6px 12px;border-radius:999px;font-size:14px}
+.quote{background:#fff;border-radius:20px;padding:20px 22px;box-shadow:inset 0 0 0 1.5px var(--line)}
+.quote h4{font-family:var(--serif);font-size:19px;font-weight:600;margin-bottom:10px}
+.quote .row{display:flex;justify-content:space-between;padding:7px 0;font-size:15px;border-bottom:1px dashed var(--line)}
+.quote .row span:last-child{font-variant-numeric:tabular-nums;font-weight:500}
+.quote .row.total{border:0;padding-top:12px;font-weight:700;font-size:17px}
+.quote small{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+.checks{margin:24px 0}
+.checks h4{font-family:var(--serif);font-size:19px;font-weight:600;margin-bottom:10px}
+.checks ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+.checks li{display:flex;gap:9px;font-size:14.5px;align-items:flex-start;opacity:0;transform:translateX(-8px)}
+.detail[open] .checks li{animation:tick .45s ease forwards;animation-delay:calc(var(--i) * 70ms + .25s)}
+@keyframes tick{to{opacity:1;transform:none}}
+.checks li i{flex:none;width:19px;height:19px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-style:normal;font-size:11px;margin-top:2px}
+.d-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.d-promise{margin-top:16px;font-size:14px;color:var(--muted)}
+@media (max-width:820px){.d-grid{grid-template-columns:1fr;overflow:auto}.d-media .arch{aspect-ratio:1/1;max-width:340px;margin:0 auto}.d-body{overflow:visible;padding:26px 22px}.checks ul{grid-template-columns:1fr}}
+
+/* journey */
+.journey{padding:96px 0;background:var(--lilac)}
+.steps{margin-top:50px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;top:34px;left:8%;right:8%;height:2px;background:repeating-linear-gradient(90deg,var(--orange) 0 10px,transparent 10px 18px)}
+.step{position:relative;text-align:center;padding:0 6px}
+.step .num{width:68px;height:68px;margin:0 auto 18px;border-radius:999px 999px 10px 10px;background:var(--violet);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:26px;position:relative;box-shadow:0 0 0 6px var(--lilac)}
+.step:last-child .num{background:var(--orange)}
+.step h3{font-size:20px;margin-bottom:8px}
+.step p{font-size:15px;color:var(--muted)}
+.step .feel{display:inline-block;margin-top:12px;font-size:13px;font-weight:600;color:var(--orange-ink);background:#fff;padding:5px 11px;border-radius:999px}
+@media (max-width:900px){.steps{grid-template-columns:1fr;gap:26px}.steps::before{top:0;bottom:0;left:33px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--orange) 0 10px,transparent 10px 18px)}.step{text-align:left;display:grid;grid-template-columns:68px 1fr;gap:0 18px}.step .num{margin:0;grid-row:span 3}.step .feel{justify-self:start}}
+
+/* open book */
+.book{padding:96px 0}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.book .paper{background:#fff;border-radius:22px;padding:30px;box-shadow:0 30px 60px -40px rgba(38,26,102,.5),inset 0 0 0 1.5px var(--line);position:relative}
+.book .paper::before{content:"";position:absolute;left:30px;right:30px;top:-10px;height:10px;border-radius:10px 10px 0 0;background:var(--orange)}
+.book ul{list-style:none;padding:0;margin-top:22px}
+.book ul li{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.book ul li b{display:block}
+.book ul li span{color:var(--muted);font-size:15px}
+.book .no{flex:none;width:28px;height:28px;border-radius:50%;background:var(--peach);color:var(--orange-ink);display:grid;place-items:center;font-weight:700;font-size:14px}
+@media (max-width:900px){.book-grid{grid-template-columns:1fr}}
+
+/* story */
+.story{background:var(--violet-deep);color:#fff;padding:100px 0;overflow:hidden}
+.story-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.story .photo{border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 0 0 2px rgba(239,95,24,.6),0 40px 80px -40px rgba(0,0,0,.6)}.story .photo img{width:100%;height:auto}
+.story p{color:#D9D3F7;font-size:18px;max-width:56ch;margin-top:18px}
+.story blockquote{margin-top:28px;font-family:var(--serif);font-size:26px;line-height:1.3;color:#fff;padding-left:20px;border-left:3px solid var(--orange)}
+.founders{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+.founder{background:rgba(255,255,255,.06);border-radius:18px;padding:18px 20px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.founder b{font-family:var(--serif);font-size:20px;font-weight:600}
+.founder span{display:block;font-size:14px;color:#BDB4EC;margin-top:2px}
+.founder em{display:block;margin-top:10px;font-size:15px;color:var(--orange-soft)}
+@media (max-width:900px){.story-grid,.founders{grid-template-columns:1fr}.story .photo{max-width:360px}}
+
+/* free check */
+.check{padding:96px 0}
+.check-box{background:var(--orange);border-radius:32px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:48px;color:#fff;position:relative;overflow:hidden}
+.check-box h2{color:#fff}
+.check-box p{margin-top:14px;font-size:18px;color:#FFE6D8}
+.check-box form{background:#fff;color:var(--ink);border-radius:22px;padding:26px;display:grid;gap:14px;position:relative;z-index:1}
+.check-box label{font-size:14px;font-weight:600;display:grid;gap:6px}
+.check-box input,.check-box select,.check-box textarea{font:inherit;font-size:16px;color:var(--ink);border:0;border-radius:12px;background:var(--lilac);padding:12px 14px;box-shadow:inset 0 0 0 1.5px var(--line)}
+.check-box input:focus,.check-box select:focus,.check-box textarea:focus{outline:none;box-shadow:inset 0 0 0 2px var(--violet)}
+.check-box form .btn{justify-content:center;background:var(--violet);color:#fff}
+.check-box form small{color:var(--muted);font-size:13px;text-align:center}
+.check-box .bigmark{position:absolute;left:-60px;bottom:-90px;width:340px;opacity:.13}
+@media (max-width:900px){.check-box{grid-template-columns:1fr;padding:34px 24px}}
+
+/* footer */
+footer{background:var(--violet);color:#CFC8F2;padding:60px 0 110px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer .brand b{color:#fff}
+footer h4{font-family:var(--serif);color:#fff;font-size:18px;font-weight:600;margin-bottom:12px}
+footer ul{list-style:none;padding:0;display:grid;gap:8px;font-size:15px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer .te{color:var(--orange-soft);font-size:20px;margin-top:16px}
+.legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media (max-width:800px){.foot{grid-template-columns:1fr}footer{padding-bottom:120px}}
+
+/* sticky mobile bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;gap:8px;background:var(--violet);padding:8px;border-radius:999px;box-shadow:0 20px 40px -14px rgba(26,18,72,.6)}
+.mbar a{flex:1;justify-content:center;padding:13px 10px;font-size:15px}
+.mbar .btn-ghost{box-shadow:none;color:#fff}
+@media (max-width:760px){.mbar{display:flex}}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:50;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.4);transition:transform .2s}
+.wa-float:hover{transform:scale(1.06)}
+.wa-float svg{width:30px;height:30px;color:#fff}
+@media (max-width:760px){.wa-float{display:none}}
+
+
+/* ===== depth layer: colour morphs, glass, line drawings ===== */
+body{background:
+ radial-gradient(900px 600px at 8% -5%, #EEE6FF 0%, transparent 60%),
+ radial-gradient(800px 600px at 100% 10%, #FFE1CF 0%, transparent 55%),
+ linear-gradient(180deg,#FBF7F2,#F6F0FB);background-attachment:fixed}
+header.top{background:rgba(255,255,255,.55);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid rgba(255,255,255,.7)}
+header.top.scrolled{border-color:rgba(38,26,102,.10);box-shadow:0 10px 30px -20px rgba(38,26,102,.35)}
+
+.hero{position:relative;isolation:isolate;overflow:visible}
+.hero::before{content:"";position:absolute;inset:-10% -5% -160px;z-index:-2;mask-image:linear-gradient(180deg,#000 70%,transparent);-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);background:
+ radial-gradient(520px 420px at 78% 38%, rgba(239,95,24,.30), transparent 65%),
+ radial-gradient(600px 500px at 62% 70%, rgba(124,99,230,.32), transparent 65%),
+ radial-gradient(500px 400px at 10% 20%, rgba(214,204,255,.7), transparent 65%);filter:blur(10px);animation:morph 18s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%20fill%3D%22none%22%20stroke%3D%22%23261A66%22%20stroke-opacity%3D%22.07%22%20stroke-width%3D%221.5%22%3E%3Cpath%20d%3D%22M40%20150V80a50%2050%200%200%201%20100%200v70%22/%3E%3Cpath%20d%3D%22M55%20150V82a35%2035%200%200%201%2070%200v68%22/%3E%3Cpath%20d%3D%22M90%2024l6%206-6%206-6-6z%22/%3E%3C/svg%3E");mask-image:linear-gradient(90deg,transparent,#000 45%,#000 70%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%,#000 70%,transparent)}
+@keyframes morph{0%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-3%,2%,0) scale(1.06)}100%{transform:translate3d(2%,-2%,0) scale(1.02)}}
+.since{background:rgba(255,255,255,.6);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),0 6px 20px -12px rgba(38,26,102,.4)}
+.proof{border-top:0;background:rgba(255,255,255,.45);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:22px;padding:20px 24px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.8),0 20px 40px -30px rgba(38,26,102,.5)}
+.proof{flex-wrap:nowrap;gap:0;display:grid;grid-template-columns:repeat(3,1fr)}.proof div{min-width:0}.proof div+div{padding-left:20px;margin-left:20px;border-left:1px solid rgba(38,26,102,.12)}
+.proof strong{background:linear-gradient(120deg,var(--violet),#6B4FD8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gate-frame{background:linear-gradient(160deg,#3A2C86,#261A66 55%,#1A1248)}
+.seal{background:rgba(255,255,255,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),0 20px 40px -18px rgba(38,26,102,.45)}
+.hero h1{background:linear-gradient(100deg,#261A66 20%,#4B33B5 75%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 em{background:linear-gradient(100deg,#EF5F18,#C2490D);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.fears{background:
+ radial-gradient(700px 400px at 90% 0%, rgba(239,95,24,.35), transparent 60%),
+ radial-gradient(600px 500px at 0% 100%, rgba(107,79,216,.55), transparent 60%),
+ linear-gradient(160deg,#2D1F78,#1A1248);}
+.fears::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-opacity%3D%22.07%22%20stroke-width%3D%221.5%22%3E%3Cpath%20d%3D%22M40%20150V80a50%2050%200%200%201%20100%200v70%22/%3E%3Cpath%20d%3D%22M55%20150V82a35%2035%200%200%201%2070%200v68%22/%3E%3Cpath%20d%3D%22M90%2024l6%206-6%206-6-6z%22/%3E%3C/svg%3E");pointer-events:none}
+.fear-list{border-top:0;gap:18px}
+.fear-list li,.fear-list li+li{border:0;padding:26px;background:rgba(255,255,255,.07);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:24px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),inset 0 1px 0 rgba(255,255,255,.25)}
+.fear-list li::before{content:"";display:block;width:36px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--orange),#FF9A66);margin-bottom:18px}
+
+.cat{position:relative;isolation:isolate}
+.cat::before{content:"";position:absolute;inset:0;z-index:-1;background:
+ radial-gradient(600px 400px at 0% 20%, rgba(214,204,255,.65), transparent 65%),
+ radial-gradient(700px 500px at 100% 60%, rgba(255,205,178,.55), transparent 65%),
+ url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22600%22%20height%3D%22300%22%20viewBox%3D%220%200%20600%20300%22%20fill%3D%22none%22%20stroke%3D%22%23EF5F18%22%20stroke-opacity%3D%22.12%22%20stroke-width%3D%221.2%22%3E%3Cpath%20d%3D%22M0%2060%20Q150%2020%20300%2060%20T600%2060%22/%3E%3Cpath%20d%3D%22M0%20100%20Q150%2060%20300%20100%20T600%20100%22/%3E%3Cpath%20d%3D%22M0%20140%20Q150%20100%20300%20140%20T600%20140%22/%3E%3Cpath%20d%3D%22M0%20180%20Q150%20140%20300%20180%20T600%20180%22/%3E%3Cpath%20d%3D%22M0%20220%20Q150%20180%20300%20220%20T600%20220%22/%3E%3C/svg%3E") center 40px/1200px auto repeat-x}
+.chip{background:rgba(255,255,255,.6);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),0 6px 16px -12px rgba(38,26,102,.5)}
+.chip[aria-pressed=true]{background:linear-gradient(135deg,#3A2C86,#261A66);box-shadow:0 10px 20px -10px rgba(38,26,102,.7)}
+.search input{background:rgba(255,255,255,.65);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),0 6px 16px -12px rgba(38,26,102,.5)}
+.sample-note{background:linear-gradient(90deg,rgba(255,225,207,.85),rgba(255,240,230,.6));backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.8)}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,.5));backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),0 30px 50px -36px rgba(38,26,102,.55)}
+.card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;background:linear-gradient(160deg,rgba(239,95,24,.0),rgba(239,95,24,.55),rgba(107,79,216,.55));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .45s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card:hover{box-shadow:inset 0 0 0 1px rgba(255,255,255,.95),0 40px 70px -30px rgba(107,79,216,.55)}
+.badge-v{background:rgba(255,255,255,.75);backdrop-filter:blur(10px)}
+.card .price{background:linear-gradient(100deg,var(--violet),#6B4FD8);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.journey{background:
+ radial-gradient(600px 400px at 100% 0%, rgba(255,205,178,.6), transparent 60%),
+ radial-gradient(600px 500px at 0% 100%, rgba(196,182,255,.65), transparent 60%),
+ linear-gradient(180deg,#F1ECFC,#F7F2FA);position:relative}
+.journey::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%20fill%3D%22none%22%20stroke%3D%22%23261A66%22%20stroke-opacity%3D%22.07%22%20stroke-width%3D%221.5%22%3E%3Cpath%20d%3D%22M40%20150V80a50%2050%200%200%201%20100%200v70%22/%3E%3Cpath%20d%3D%22M55%20150V82a35%2035%200%200%201%2070%200v68%22/%3E%3Cpath%20d%3D%22M90%2024l6%206-6%206-6-6z%22/%3E%3C/svg%3E");opacity:.8;pointer-events:none;mask-image:linear-gradient(180deg,#000,transparent 70%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%)}
+.journey .wrap{position:relative;z-index:1}
+.step .num{background:linear-gradient(160deg,#4B33B5,#261A66);box-shadow:0 0 0 6px rgba(255,255,255,.7),0 14px 24px -12px rgba(38,26,102,.6)}
+.step:last-child .num{background:linear-gradient(160deg,#FF8A4C,#EF5F18)}
+.step .feel{background:rgba(255,255,255,.7);backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.9)}
+
+.book{position:relative;isolation:isolate}
+.book::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(520px 380px at 80% 50%, rgba(239,95,24,.22), transparent 65%),radial-gradient(500px 360px at 60% 70%, rgba(107,79,216,.25), transparent 65%)}
+.book .paper{background:rgba(255,255,255,.62);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.95),0 40px 70px -40px rgba(38,26,102,.55)}
+.book .paper::before{background:linear-gradient(90deg,#EF5F18,#FF9A66,#6B4FD8)}
+
+.story{background:
+ radial-gradient(600px 500px at 10% 30%, rgba(239,95,24,.28), transparent 60%),
+ radial-gradient(700px 500px at 100% 100%, rgba(107,79,216,.5), transparent 60%),
+ linear-gradient(160deg,#241866,#140E3A);position:relative}
+.story::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-opacity%3D%22.07%22%20stroke-width%3D%221.5%22%3E%3Cpath%20d%3D%22M40%20150V80a50%2050%200%200%201%20100%200v70%22/%3E%3Cpath%20d%3D%22M55%20150V82a35%2035%200%200%201%2070%200v68%22/%3E%3Cpath%20d%3D%22M90%2024l6%206-6%206-6-6z%22/%3E%3C/svg%3E");pointer-events:none}
+.story .wrap{position:relative;z-index:1}
+.founder{background:rgba(255,255,255,.07);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),inset 0 1px 0 rgba(255,255,255,.25)}
+
+.check-box{background:
+ radial-gradient(500px 380px at 100% 0%, rgba(107,79,216,.75), transparent 60%),
+ radial-gradient(500px 400px at 0% 100%, rgba(255,154,102,.9), transparent 60%),
+ linear-gradient(135deg,#F2661F,#E0520D 50%,#B84012);box-shadow:0 50px 90px -50px rgba(224,82,13,.8)}
+.check-box::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-opacity%3D%22.07%22%20stroke-width%3D%221.5%22%3E%3Cpath%20d%3D%22M40%20150V80a50%2050%200%200%201%20100%200v70%22/%3E%3Cpath%20d%3D%22M55%20150V82a35%2035%200%200%201%2070%200v68%22/%3E%3Cpath%20d%3D%22M90%2024l6%206-6%206-6-6z%22/%3E%3C/svg%3E");pointer-events:none}
+.check-box form{background:rgba(255,255,255,.82);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.95),0 30px 60px -30px rgba(38,26,102,.6)}
+.check-box form .btn{background:linear-gradient(135deg,#3A2C86,#261A66)}
+.check-box input,.check-box select,.check-box textarea{background:rgba(244,241,250,.85)}
+
+footer{background:radial-gradient(600px 300px at 90% 0%, rgba(239,95,24,.22), transparent 60%),linear-gradient(180deg,#261A66,#140E3A);position:relative}
+footer::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-opacity%3D%22.07%22%20stroke-width%3D%221.5%22%3E%3Cpath%20d%3D%22M40%20150V80a50%2050%200%200%201%20100%200v70%22/%3E%3Cpath%20d%3D%22M55%20150V82a35%2035%200%200%201%2070%200v68%22/%3E%3Cpath%20d%3D%22M90%2024l6%206-6%206-6-6z%22/%3E%3C/svg%3E");pointer-events:none}
+footer .wrap{position:relative;z-index:1}
+.btn-primary{background:linear-gradient(135deg,#FF7A35,#EF5F18 55%,#D9500F)}
+.btn-primary:hover{background:linear-gradient(135deg,#FF8A4C,#EF5F18)}
+.btn-ghost{background:rgba(255,255,255,.45);backdrop-filter:blur(10px)}
+.mbar .btn-ghost{background:rgba(255,255,255,.12)}
+.mbar{background:rgba(38,26,102,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+dialog.detail{background:linear-gradient(160deg,#FFFFFF,#F6F1FD)}
+.d-media{background:radial-gradient(400px 300px at 20% 0%, rgba(239,95,24,.35), transparent 60%),linear-gradient(160deg,#3A2C86,#1A1248)}
+.quote{background:rgba(255,255,255,.8)}
+
+
+/* photos in cards */
+.card .media img,.d-media .arch img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.card:hover .media img{transform:scale(1.08)}
+.card .media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(26,18,72,.45));pointer-events:none}
+.ai-note{font-size:12px;color:var(--muted);margin-top:14px;text-align:center}
+.d-media .arch{position:relative}
+/* marquee */
+.marquee{position:relative;overflow:hidden;padding:18px 0;background:linear-gradient(90deg,#EF5F18,#F07A3A 40%,#6B4FD8);color:#fff;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee .track{display:flex;gap:0;width:max-content;animation:slide 38s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee span{display:inline-flex;align-items:center;gap:14px;padding:0 26px;font-weight:600;font-size:16px;white-space:nowrap}
+.marquee span::before{content:"";width:10px;height:10px;background:#fff;transform:rotate(45deg);border-radius:2px;opacity:.85}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* track record */
+.record{padding:96px 0;position:relative;isolation:isolate}
+.record::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(600px 400px at 85% 20%,rgba(239,95,24,.20),transparent 60%),radial-gradient(600px 400px at 10% 90%,rgba(107,79,216,.25),transparent 60%)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.stat{background:rgba(255,255,255,.6);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:999px 999px 22px 22px;padding:64px 22px 30px;text-align:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.95),0 30px 50px -36px rgba(38,26,102,.55);position:relative;overflow:hidden}
+.stat::after{content:"";position:absolute;inset:8px;border-radius:999px 999px 16px 16px;padding:2px;background:linear-gradient(160deg,#EF5F18,#6B4FD8);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;clip-path:inset(0 0 100% 0);transition:clip-path 1.8s cubic-bezier(.5,0,.2,1) .2s;pointer-events:none}.stat.in::after{clip-path:inset(0 0 0 0)}
+
+.stat b{display:block;font-family:var(--serif);font-size:56px;font-weight:600;line-height:1;background:linear-gradient(120deg,#261A66,#6B4FD8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat b sup{font-size:.45em}
+.stat span{display:block;margin-top:10px;color:var(--muted);font-size:15px}
+.timeline{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:11px;height:2px;background:linear-gradient(90deg,#EF5F18,#6B4FD8);transform-origin:left;transform:scaleX(0);transition:transform 1.6s cubic-bezier(.5,0,.2,1)}
+.timeline.in::before{transform:scaleX(1)}
+.tl{padding:36px 24px 0 0;position:relative;opacity:0;transform:translateY(14px);transition:all .7s ease}
+.timeline.in .tl{opacity:1;transform:none}
+.timeline.in .tl:nth-child(2){transition-delay:.5s}.timeline.in .tl:nth-child(3){transition-delay:1s}
+.tl::before{content:"";position:absolute;left:0;top:2px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px #EF5F18}
+.tl:last-child::before{background:#EF5F18;box-shadow:0 0 0 4px rgba(239,95,24,.3),0 0 0 10px rgba(239,95,24,.12)}
+.tl b{font-family:var(--serif);font-size:28px}
+.tl p{color:var(--muted);margin-top:6px;max-width:32ch}
+@media (max-width:860px){.stats{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr;gap:26px}.timeline::before{display:none}}
+/* scroll reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.gate{transition:transform .4s ease-out;transform-style:preserve-3d}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.grid.reveal .card{opacity:1;transform:none}.checks li{opacity:1;transform:none}.door{display:none}.seal{opacity:1;transform:none}html{scroll-behavior:auto}.rv{opacity:1;transform:none}.marquee .track{animation:none}.tl{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Thorana Estates home">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><polygon points="60,4 69,13 60,22 51,13" fill="#EF5F18"></polygon><rect x="18" y="24" width="84" height="8" rx="1" fill="#261A66"></rect><rect x="22" y="32" width="18" height="6" fill="#261A66"></rect><rect x="80" y="32" width="18" height="6" fill="#261A66"></rect><rect x="26" y="38" width="10" height="68" fill="#261A66"></rect><rect x="84" y="38" width="10" height="68" fill="#261A66"></rect><path d="M36 70 C36 50 46 42 60 40 C74 42 84 50 84 70" fill="none" stroke="#261A66" stroke-width="5" stroke-linecap="round"></path><rect x="20" y="106" width="22" height="8" fill="#261A66"></rect><rect x="78" y="106" width="22" height="8" fill="#261A66"></rect><path d="M40 86 Q60 78 80 86" fill="none" stroke="#EF5F18" stroke-width="3.5" stroke-linecap="round"></path><path d="M40 97 Q60 90 80 97" fill="none" stroke="#EF5F18" stroke-width="3.5" stroke-linecap="round"></path></svg>
+      <span><b>THORANA</b><small>ESTATES · SINCE 1999</small></span>
+    </a>
+    <ul>
+      <li><a href="#properties">Properties</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#open-book">Pricing</a></li>
+      <li><a href="#story">Our story</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#free-check">Free land check</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="since"><i>✓</i>Two generations in Warangal and Hyderabad, since 1999</span>
+      <h1>The gateway to property <em>you can trust.</em></h1>
+      <p class="te te-line" lang="te">మన నేల, మన నమ్మకం</p>
+      <p class="lede">Every plot and home we show has already passed a 12-point legal check. You see the owner's price, our fee and every document before you pay a single rupee.</p>
+      <div class="hero-ctas" style="margin-top:30px">
+        <a class="btn btn-primary" href="#properties">Explore verified properties</a>
+        <a class="btn btn-ghost" href="#free-check">Check a property for free</a>
+      </div>
+      <div class="proof">
+        <div><strong>1999</strong><span>On the ground since</span></div>
+        <div><strong>12</strong><span>Legal checks per property</span></div>
+        <div><strong>₹0</strong><span>Hidden margins, ever</span></div>
+      </div>
+    </div>
+    <div class="gate" id="gate" aria-hidden="true">
+      <span class="crest"></span>
+      <div class="gate-frame">
+        <div class="gate-view">
+          <svg class="scene" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+            <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB98F"/><stop offset=".55" stop-color="#FFE3CF"/><stop offset="1" stop-color="#FBF7F2"/></linearGradient></defs>
+            <rect width="400" height="500" fill="url(#sky)"/>
+            <circle cx="200" cy="230" r="62" fill="#EF5F18"/>
+            <path d="M0 300 Q90 255 180 290 T400 270 V500 H0Z" fill="#C9BEF0"/>
+            <path d="M0 335 Q120 300 240 330 T400 320 V500 H0Z" fill="#8F7FD6"/>
+            <path d="M0 380 L400 360 V500 H0Z" fill="#3A2C86"/>
+            <g stroke="#EF5F18" stroke-width="2" fill="none" opacity=".9">
+              <path d="M200 500 L196 372"/><path d="M40 500 L150 376"/><path d="M360 500 L252 372"/><path d="M0 440 L400 420"/>
+            </g>
+            <g fill="#FBF7F2"><rect x="112" y="350" width="6" height="22"/><rect x="270" y="346" width="6" height="22"/></g>
+            <g fill="#261A66"><path d="M300 300 q6-28 12 0z"/><rect x="305" y="298" width="2" height="12"/><path d="M76 296 q7-34 14 0z"/><rect x="82" y="294" width="2" height="14"/></g>
+          </svg>
+          <div class="door l"></div><div class="door r"></div>
+        </div>
+      </div>
+      <div class="seal"><span class="tick">✓</span><span><b>Title verified</b><span>30-year EC · lawyer signed</span></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-label="What every Thorana property comes with"><div class="track"><span>Every property passes 12 legal checks</span><span>30-year encumbrance certificate pulled</span><span>Lawyer-signed verification reports</span><span>Owner's price shown, never hidden</span><span>KUDA, HMDA and DTCP approvals verified</span><span>RERA registered projects only</span><span>On the ground in Warangal since 1999</span><span>Mutation and resale help after you buy</span><span>Photo updates for NRI owners</span><span>No cash deals, no promised returns</span><span>Every property passes 12 legal checks</span><span>30-year encumbrance certificate pulled</span><span>Lawyer-signed verification reports</span><span>Owner's price shown, never hidden</span><span>KUDA, HMDA and DTCP approvals verified</span><span>RERA registered projects only</span><span>On the ground in Warangal since 1999</span><span>Mutation and resale help after you buy</span><span>Photo updates for NRI owners</span><span>No cash deals, no promised returns</span></div></div>
+<section class="fears on-dark">
+  <svg class="pattern" viewBox="0 0 120 120" aria-hidden="true"><polygon points="60,4 69,13 60,22 51,13" fill="#EF5F18"></polygon><rect x="18" y="24" width="84" height="8" rx="1" fill="#FBF7F2"></rect><rect x="22" y="32" width="18" height="6" fill="#FBF7F2"></rect><rect x="80" y="32" width="18" height="6" fill="#FBF7F2"></rect><rect x="26" y="38" width="10" height="68" fill="#FBF7F2"></rect><rect x="84" y="38" width="10" height="68" fill="#FBF7F2"></rect><path d="M36 70 C36 50 46 42 60 40 C74 42 84 50 84 70" fill="none" stroke="#FBF7F2" stroke-width="5" stroke-linecap="round"></path><rect x="20" y="106" width="22" height="8" fill="#FBF7F2"></rect><rect x="78" y="106" width="22" height="8" fill="#FBF7F2"></rect><path d="M40 86 Q60 78 80 86" fill="none" stroke="#EF5F18" stroke-width="3.5" stroke-linecap="round"></path><path d="M40 97 Q60 90 80 97" fill="none" stroke="#EF5F18" stroke-width="3.5" stroke-linecap="round"></path></svg>
+  <div class="wrap">
+    <h2 class="rv">Buying land shouldn't feel like a gamble.</h2>
+    <p class="lede" style="margin-top:14px">These are the three worries we hear from almost every buyer. Here is what we do about each one.</p>
+    <ul class="fear-list" style="padding:0">
+      <li class="rv"><q>What if the land has a dispute I don't know about?</q><p>We pull the <b>30-year encumbrance certificate</b>, land records and court searches, and a named lawyer signs the report.</p></li>
+      <li class="rv"><q>Is the broker hiding a margin in this price?</q><p>Every quote shows the <b>owner's price and our fee</b> on one page. Show it to your own lawyer if you like.</p></li>
+      <li class="rv"><q>Who will help me after registration?</q><p>We stay for <b>mutation, record updates and resale</b>. NRI families get photo updates every six months.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cat" id="properties">
+  <div class="wrap">
+    <div class="cat-head">
+      <div>
+        <h2 class="rv">Walk through verified properties</h2>
+        <p class="lede">Every listing here has cleared our checks before you ever see it. Tap a property to open its quote and verification report.</p>
+      </div>
+    </div>
+    <div class="toolbar">
+      <div class="chips" role="group" aria-label="Filter by type" id="chips"></div>
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search a place, e.g. Hanamkonda" aria-label="Search by place"></label>
+    </div>
+    <p class="sample-note" id="sample-note"><span>●</span><span>These are sample listings with AI-generated preview photos that show how our catalogue works. Live verified listings are being added. Ask us on WhatsApp for what's available today.</span></p>
+    <div class="grid reveal" id="grid"></div>
+  </div>
+</section>
+
+<section class="record" id="record">
+  <svg width="0" height="0" style="position:absolute"><defs><linearGradient id="arcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EF5F18"/><stop offset="1" stop-color="#6B4FD8"/></linearGradient></defs></svg>
+  <div class="wrap">
+    <h2 class="rv">A track record you can walk on</h2>
+    <p class="lede rv" style="margin-top:14px">Thorana is new. The knowledge behind it is not.</p>
+    <div class="stats">
+      <div class="stat rv" data-plus="1"><b data-count="27">0</b><span>Years on the ground in Warangal and Hyderabad</span></div>
+      <div class="stat rv"><b data-count="2">0</b><span>Generations of the same family, same standard</span></div>
+      <div class="stat rv"><b data-count="12">0</b><span>Legal checks before any property is shown</span></div>
+      <div class="stat rv"><b data-count="0" data-prefix="₹">₹0</b><span>Hidden margin in any quote</span></div>
+    </div>
+    <div class="timeline">
+      <div class="tl"><b>1999</b><p>My father starts walking the ventures of Warangal, learning every survey number and owner.</p></div>
+      <div class="tl"><b>Since then</b><p>Ventures across Warangal and Hyderabad, built on word of mouth and kept promises.</p></div>
+      <div class="tl"><b>2026</b><p>Thorana Estates opens that knowledge to everyone: verified listings, open-book quotes, help after the sale.</p></div>
+    </div>
+  </div>
+</section>
+<section class="journey" id="how">
+  <div class="wrap">
+    <h2 class="rv">From first message to keys in hand</h2>
+    <p class="lede" style="margin-top:14px">Five steps. One team. No pressure at any point.</p>
+    <div class="steps">
+      <div class="step rv"><div class="num">1</div><h3>Tell us what you need</h3><p>Budget, place and purpose. A real person replies on WhatsApp within 30 minutes.</p><span class="feel">You feel heard</span></div>
+      <div class="step rv"><div class="num">2</div><h3>Get a verified shortlist</h3><p>Only properties that passed all 12 checks. We say no to most of what we see.</p><span class="feel">You feel safe</span></div>
+      <div class="step rv"><div class="num">3</div><h3>Visit with the report</h3><p>My father or I walk the land with you, verification report printed in hand.</p><span class="feel">You feel sure</span></div>
+      <div class="step rv"><div class="num">4</div><h3>Take an open-book quote</h3><p>Owner's price, our fee, every cost on one page, held for 7 days.</p><span class="feel">You feel in control</span></div>
+      <div class="step rv"><div class="num">5</div><h3>Register and celebrate</h3><p>We handle registration and mutation, then stay for updates and resale.</p><span class="feel">You feel proud</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="open-book">
+  <div class="wrap book-grid">
+    <div>
+      <h2 class="rv">An open-book quote, every time</h2>
+      <p class="lede" style="margin-top:14px">Most buyers never learn how much of the price went to the middleman. With us it is printed on page one.</p>
+      <ul>
+        <li><span class="no">1</span><div><b>Owner's price, shown separately</b><span>Exactly what the seller receives.</span></div></li>
+        <li><span class="no">2</span><div><b>Our fee, in rupees</b><span>Agreed before you visit, never added later.</span></div></li>
+        <li><span class="no">3</span><div><b>Government charges, estimated upfront</b><span>Stamp duty and registration, so nothing surprises you.</span></div></li>
+        <li><span class="no">4</span><div><b>A 7-day hold</b><span>Time to think and to show your lawyer. No "today only" offers.</span></div></li>
+      </ul>
+    </div>
+    <div class="paper rv" aria-label="Example quote">
+      <div class="quote" style="box-shadow:none;padding:0">
+        <h4>Example quote · 200 sq yd plot, Hanamkonda</h4>
+        <div class="row"><span>Owner's price</span><span>₹38,00,000</span></div>
+        <div class="row"><span>Thorana fee</span><span>₹76,000</span></div>
+        <div class="row"><span>Stamp duty and registration (est.)</span><span>₹2,85,000</span></div>
+        <div class="row total"><span>You pay in total</span><span>₹41,61,000</span></div>
+        <small>Example figures for illustration. Your quote shows the real numbers for your property.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story on-dark" id="story">
+  <div class="wrap story-grid">
+    <div class="photo"><img src="img/founders.jpg" alt="The Thorana Estates founders" loading="lazy"></div>
+    <div>
+      <h2 class="rv">Two generations, one standard</h2>
+      <p>Since 1999 my father has walked the ventures of Warangal and Hyderabad. He knows which survey numbers are clean, which owners keep their word and which layouts failed. Thorana puts that knowledge in front of every buyer, with documents and prices in the open.</p>
+      <p>The name comes from the Kakatiya Kala Thoranam, the 800-year-old gateway of Warangal. It still stands because it was built right.</p>
+      <blockquote>“My father knows every acre. I make sure you see what he sees.”</blockquote>
+      <div class="founders">
+        <div class="founder rv"><b>Rithvik</b><span>Co-founder · NIT Karnataka, Surathkal</span><em>Trust isn't a tagline. It's every document, shown before you ask.</em></div>
+        <div class="founder rv"><b>Rahul</b><span>Co-founder · IIT Patna</span><em>Engineers check everything twice. Your home deserves the same.</em></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="check" id="free-check">
+  <div class="wrap">
+    <div class="check-box">
+      <svg class="bigmark" viewBox="0 0 120 120" aria-hidden="true"><polygon points="60,4 69,13 60,22 51,13" fill="#EF5F18"></polygon><rect x="18" y="24" width="84" height="8" rx="1" fill="#FBF7F2"></rect><rect x="22" y="32" width="18" height="6" fill="#FBF7F2"></rect><rect x="80" y="32" width="18" height="6" fill="#FBF7F2"></rect><rect x="26" y="38" width="10" height="68" fill="#FBF7F2"></rect><rect x="84" y="38" width="10" height="68" fill="#FBF7F2"></rect><path d="M36 70 C36 50 46 42 60 40 C74 42 84 50 84 70" fill="none" stroke="#FBF7F2" stroke-width="5" stroke-linecap="round"></path><rect x="20" y="106" width="22" height="8" fill="#FBF7F2"></rect><rect x="78" y="106" width="22" height="8" fill="#FBF7F2"></rect><path d="M40 86 Q60 78 80 86" fill="none" stroke="#EF5F18" stroke-width="3.5" stroke-linecap="round"></path><path d="M40 97 Q60 90 80 97" fill="none" stroke="#EF5F18" stroke-width="3.5" stroke-linecap="round"></path></svg>
+      <div style="position:relative">
+        <h2>Found a property already? We'll check it for free.</h2>
+        <p>Send us the location and survey number. We look at the land records and tell you honestly what we find, even if you don't buy through us.</p>
+        <p lang="te" class="te" style="color:#fff;font-size:22px;margin-top:22px">నమ్మకానికి తోరణం</p>
+      </div>
+      <form id="checkForm">
+        <label>Your name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+        <label>Where is the property?<input name="place" required placeholder="Village or area, district"></label>
+        <label>Survey or plot number (if you have it)<input name="survey" placeholder="e.g. Sy. No. 214/A"></label>
+        <label>What do you want to know?<select name="need"><option>Is the title clean?</option><option>Is the price fair?</option><option>Is the layout approved?</option><option>All of the above</option></select></label>
+        <button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.6 11.6 0 0 1-4.5-4c-.3-.5-1.1-1.6-1.1-3s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l1-1.2c.2-.3.5-.2.7-.1l2 1c.3.1.5.2.6.3 0 .2 0 .8-.1 1.2Z"/></svg>Send for a free check on WhatsApp</button>
+        <small>This opens WhatsApp with your details filled in. Nothing is stored on this website.</small>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top"><svg viewBox="0 0 120 120" aria-hidden="true"><polygon points="60,4 69,13 60,22 51,13" fill="#EF5F18"></polygon><rect x="18" y="24" width="84" height="8" rx="1" fill="#FBF7F2"></rect><rect x="22" y="32" width="18" height="6" fill="#FBF7F2"></rect><rect x="80" y="32" width="18" height="6" fill="#FBF7F2"></rect><rect x="26" y="38" width="10" height="68" fill="#FBF7F2"></rect><rect x="84" y="38" width="10" height="68" fill="#FBF7F2"></rect><path d="M36 70 C36 50 46 42 60 40 C74 42 84 50 84 70" fill="none" stroke="#FBF7F2" stroke-width="5" stroke-linecap="round"></path><rect x="20" y="106" width="22" height="8" fill="#FBF7F2"></rect><rect x="78" y="106" width="22" height="8" fill="#FBF7F2"></rect><path d="M40 86 Q60 78 80 86" fill="none" stroke="#EF5F18" stroke-width="3.5" stroke-linecap="round"></path><path d="M40 97 Q60 90 80 97" fill="none" stroke="#EF5F18" stroke-width="3.5" stroke-linecap="round"></path></svg><span><b>THORANA</b><small>ESTATES · SINCE 1999</small></span></a>
+        <p style="margin-top:16px;max-width:40ch">Verified land and homes in Warangal and Hyderabad, with open-book pricing and help long after registration.</p>
+        <p class="te" lang="te">మన నేల, మన నమ్మకం</p>
+      </div>
+      <div>
+        <h4>Talk to us</h4>
+        <ul>
+          <li><a href="WA_LINK" target="_blank" rel="noopener">WhatsApp +91 93812 90983</a></li>
+          <li><a href="mailto:info@thoranaestates.in">info@thoranaestates.in</a></li>
+          <li><a href="https://instagram.com/thorana.estates" target="_blank" rel="noopener">Instagram @thorana.estates</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#properties">Verified properties</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#open-book">Open-book pricing</a></li>
+          <li><a href="#free-check">Free land check</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>© <span id="yr"></span> Thorana Estates. Warangal and Hyderabad, Telangana.</span><span>We never ask for cash deals or promise returns.</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="WA_LINK" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.6 11.6 0 0 1-4.5-4c-.3-.5-1.1-1.6-1.1-3s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l1-1.2c.2-.3.5-.2.7-.1l2 1c.3.1.5.2.6.3 0 .2 0 .8-.1 1.2Z"/></svg></a>
+<nav class="mbar" aria-label="Quick actions"><a class="btn btn-primary" href="WA_LINK" target="_blank" rel="noopener">WhatsApp us</a><a class="btn btn-ghost" href="#free-check">Free land check</a></nav>
+
+<dialog class="detail" id="detail" aria-labelledby="d-title"></dialog>
+
+<script>
+const WA='919381290983';
+const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+document.querySelectorAll('a[href="WA_LINK"]').forEach(a=>a.href=wa('Hi Thorana Estates, I would like to know about verified properties.'));
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const P=[
+ {id:1,img:'https://d8j0ntlcm91z4.cloudfront.net/user_3EfGSKbN0Ql0da6rQ9DyrgmfqVx/hf_20261216_094814_135a3286-e0f1-41aa-b1a4-43113779679c.png',kind:'Plot',title:'Ring Road corner plot',place:'Kazipet, Hanamkonda',size:'200 sq yd',price:3800000,approval:'KUDA approved layout',hl:['East facing','30 ft road','Near NIT Warangal'],art:'plot',sample:true},
+ {id:2,img:'https://d8j0ntlcm91z4.cloudfront.net/user_3EfGSKbN0Ql0da6rQ9DyrgmfqVx/hf_20261216_094814_64133de4-d242-43e5-ae15-391176cda10a.png',kind:'Farm land',title:'Mango orchard with borewell',place:'Mulugu Road, Warangal',size:'2 acres',price:4600000,approval:'Clear land record',hl:['Borewell','Fenced','Mango trees'],art:'farm',sample:true},
+ {id:3,img:'https://d8j0ntlcm91z4.cloudfront.net/user_3EfGSKbN0Ql0da6rQ9DyrgmfqVx/hf_20261216_094813_c6bde237-4f76-4310-b0a3-32db0eb703e3.png',kind:'Plot',title:'Airport corridor plot',place:'Shamshabad, Hyderabad',size:'240 sq yd',price:6200000,approval:'HMDA approved layout',hl:['22 km to airport','40 ft road','Gated layout'],art:'plot2',sample:true},
+ {id:4,img:'https://d8j0ntlcm91z4.cloudfront.net/user_3EfGSKbN0Ql0da6rQ9DyrgmfqVx/hf_20261216_094812_33a39e71-9da1-4a2b-85fb-84b515ea8c9a.png',kind:'Home',title:'3 BHK courtyard villa',place:'Kompally, Hyderabad',size:'2,450 sq ft',price:18500000,approval:'RERA registered',hl:['Ready to move','Clubhouse','2 car parks'],art:'villa',sample:true},
+ {id:5,img:'https://d8j0ntlcm91z4.cloudfront.net/user_3EfGSKbN0Ql0da6rQ9DyrgmfqVx/hf_20261216_094812_a16bb694-b51e-442a-bf82-1136eb6cd374.png',kind:'Commercial',title:'Warehouse land on NH 44',place:'Medchal, Hyderabad',size:'1 acre',price:32000000,approval:'Industrial zone',hl:['Highway frontage','Power line','Truck access'],art:'ware',sample:true},
+ {id:6,img:'https://d8j0ntlcm91z4.cloudfront.net/user_3EfGSKbN0Ql0da6rQ9DyrgmfqVx/hf_20261216_094811_07b23881-c2e6-47e6-856a-d40fe88213b2.png',kind:'Home',title:'2 BHK near Hanamkonda bus stand',place:'Hanamkonda, Warangal',size:'1,180 sq ft',price:5800000,approval:'RERA registered',hl:['3rd floor','Lift','Covered parking'],art:'flat',sample:true},
+ {id:7,img:'https://d8j0ntlcm91z4.cloudfront.net/user_3EfGSKbN0Ql0da6rQ9DyrgmfqVx/hf_20261216_094813_1b98ba6c-e2f3-4c6c-891e-b653c30bb546.png',kind:'Farm land',title:'Tank-side farm land',place:'Narsampet, Warangal',size:'5 acres',price:5500000,approval:'Clear land record',hl:['Canal water','Black soil','Road access'],art:'farm2',sample:true},
+ {id:8,img:'https://d8j0ntlcm91z4.cloudfront.net/user_3EfGSKbN0Ql0da6rQ9DyrgmfqVx/hf_20261216_094815_d5077dea-b1f1-400a-ad03-97c15b106df2.png',kind:'Dubai',title:'1 bedroom apartment, JVC',place:'Jumeirah Village Circle, Dubai',size:'780 sq ft',price:16000000,approval:'DLD registered via licensed partner',hl:['Rental ready','Pool','Freehold'],art:'dubai',sample:true}
+];
+const CHECKS=['30-year encumbrance certificate','Land record (Bhu Bharati, Pahani)','Link documents traced','Layout or building approval','Survey and boundary check','Mutation status','Court and litigation search','Tax and dues cleared','Road access confirmed','No loans or liens','Seller identity verified','Lawyer sign-off'];
+const inr=n=>n>=1e7?'₹'+(n/1e7).toFixed(n%1e7?2:0).replace(/\.?0+$/,'')+' Cr':'₹'+(n/1e5).toFixed(n%1e5?1:0).replace(/\.0$/,'')+' L';
+const full=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+
+function art(k,id){
+ const g='g'+id+Math.random().toString(36).slice(2,6);
+ const sky=`<defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC6A3"/><stop offset="1" stop-color="#FBF7F2"/></linearGradient></defs><rect width="300" height="300" fill="url(#${g})"/>`;
+ const sun=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#EF5F18"/>`;
+ const S={
+  plot:sky+sun(210,95,34)+`<path d="M0 170 L300 150 V300 H0Z" fill="#C9BEF0"/><g fill="none" stroke="#261A66" stroke-width="2.5"><path d="M30 300 L120 165"/><path d="M270 300 L185 160"/><path d="M8 230 L292 214"/></g><path d="M120 165 L185 160 L198 214 L104 222Z" fill="#EF5F18" opacity=".9"/><g fill="#261A66"><rect x="150" y="125" width="3" height="40"/><path d="M153 125 h22 l-6 7 6 7 h-22z" fill="#EF5F18"/></g>`,
+  plot2:sky+sun(80,90,30)+`<path d="M0 160 Q150 140 300 160 V300 H0Z" fill="#8F7FD6"/><g stroke="#FBF7F2" stroke-width="2" fill="none"><path d="M0 200 H300"/><path d="M0 245 H300"/><path d="M75 160 V300"/><path d="M150 155 V300"/><path d="M225 160 V300"/></g><rect x="151" y="201" width="73" height="43" fill="#EF5F18"/><path d="M230 112 l12 -30 l12 30 z M200 120 l8 -20 l8 20z" fill="#261A66"/><path d="M40 60 l40 -6" stroke="#261A66" stroke-width="3"/><path d="M78 54 l10 -2 -4 6z" fill="#261A66"/>`,
+  farm:sky+sun(150,100,40)+`<path d="M0 165 Q150 130 300 165 V300 H0Z" fill="#3A2C86"/>${[0,1,2,3,4,5,6].map(i=>`<path d="M${-20+i*50} 300 Q150 170 150 165" stroke="#8F7FD6" stroke-width="10" fill="none"/>`).join('')}<g fill="#261A66"><circle cx="58" cy="140" r="18"/><rect x="56" y="140" width="4" height="26"/><circle cx="250" cy="138" r="15"/><rect x="248" y="138" width="4" height="24"/></g><circle cx="52" cy="134" r="3" fill="#EF5F18"/><circle cx="64" cy="142" r="3" fill="#EF5F18"/>`,
+  farm2:sky+sun(230,110,28)+`<path d="M0 150 Q150 135 300 150 V300 H0Z" fill="#8F7FD6"/><ellipse cx="90" cy="175" rx="85" ry="16" fill="#C9BEF0"/><path d="M0 205 H300 V300 H0Z" fill="#261A66"/>${[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>`<path d="M${i*26+6} 300 l6 -60 l6 60" fill="#3A2C86"/>`).join('')}<path d="M0 205 H300" stroke="#EF5F18" stroke-width="3"/>`,
+  villa:sky+sun(70,80,26)+`<path d="M0 230 H300 V300 H0Z" fill="#C9BEF0"/><path d="M60 230 V150 L150 100 L240 150 V230Z" fill="#FBF7F2" stroke="#261A66" stroke-width="3"/><path d="M45 155 L150 92 L255 155" fill="none" stroke="#EF5F18" stroke-width="8" stroke-linejoin="round"/><path d="M128 230 V185 a22 22 0 0 1 44 0 V230Z" fill="#261A66"/><rect x="82" y="168" width="28" height="30" rx="3" fill="#8F7FD6"/><rect x="190" y="168" width="28" height="30" rx="3" fill="#8F7FD6"/><g fill="#261A66"><circle cx="30" cy="200" r="16"/><rect x="28" y="200" width="4" height="30"/><circle cx="272" cy="204" r="13"/><rect x="270" y="204" width="4" height="26"/></g>`,
+  flat:sky+sun(230,70,24)+`<rect x="80" y="70" width="140" height="200" fill="#261A66"/>${[0,1,2,3,4,5].map(r=>[0,1,2].map(c=>`<rect x="${96+c*42}" y="${86+r*30}" width="26" height="18" rx="2" fill="${(r===2&&c===1)?'#EF5F18':'#8F7FD6'}"/>`).join('')).join('')}<path d="M0 270 H300 V300 H0Z" fill="#C9BEF0"/><rect x="40" y="150" width="40" height="120" fill="#3A2C86"/><rect x="220" y="120" width="44" height="150" fill="#3A2C86"/>`,
+  ware:sky+sun(60,80,26)+`<path d="M0 220 H300 V300 H0Z" fill="#3A2C86"/><path d="M50 220 V140 L150 110 L250 140 V220Z" fill="#8F7FD6"/><path d="M50 140 L150 110 L250 140" fill="none" stroke="#261A66" stroke-width="5"/><rect x="95" y="165" width="45" height="55" fill="#261A66"/><rect x="160" y="165" width="45" height="55" fill="#EF5F18"/><path d="M0 262 H300" stroke="#FBF7F2" stroke-width="3" stroke-dasharray="18 12"/>`,
+  dubai:`<defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2C86"/><stop offset="1" stop-color="#FFB98F"/></linearGradient></defs><rect width="300" height="300" fill="url(#${g})"/>`+sun(150,200,46)+`<g fill="#261A66"><path d="M146 230 L150 40 L154 230Z"/><rect x="138" y="150" width="24" height="80"/><rect x="60" y="150" width="30" height="80"/><rect x="95" y="120" width="26" height="110"/><rect x="180" y="135" width="28" height="95"/><rect x="214" y="165" width="32" height="65"/><path d="M250 230 V150 q20 10 20 80z"/></g><path d="M0 230 H300 V300 H0Z" fill="#261A66"/><path d="M0 250 Q75 242 150 250 T300 250" stroke="#EF5F18" stroke-width="2" fill="none" opacity=".7"/>`
+ };
+ return `<svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${S[k]}</svg>`;
+}
+
+const media=p=>p.img?`<img src="${p.img}" alt="${p.title}, ${p.place} (AI-generated preview image)" loading="lazy" onerror="this.outerHTML=window.__art(${p.id})">`:art(p.art,p.id);
+window.__art=id=>{const p=P.find(x=>x.id===id);return art(p.art,id)};
+const kinds=['All','Plot','Farm land','Home','Commercial','Dubai'];
+const chips=document.getElementById('chips'), grid=document.getElementById('grid'), q=document.getElementById('q');
+let cur='All';
+chips.innerHTML=kinds.map(k=>`<button class="chip" aria-pressed="${k==='All'}" data-k="${k}">${k==='Home'?'Homes':k==='Plot'?'Plots':k}<span class="n">${k==='All'?P.length:P.filter(p=>p.kind===k).length}</span></button>`).join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.k;chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));render(true)});
+q.addEventListener('input',()=>render(true));
+
+function render(anim){
+ const t=q.value.trim().toLowerCase();
+ const list=P.filter(p=>(cur==='All'||p.kind===cur)&&(!t||(p.place+' '+p.title).toLowerCase().includes(t)));
+ const html=list.length?list.map((p,i)=>`<button class="card" data-id="${p.id}" style="--d:${i*80}ms" aria-label="${p.title}, ${p.place}, ${inr(p.price)}. Open details">
+   <div class="media">${media(p)}<span class="ring"></span><span class="badge-v"><i>✓</i>12 of 12 checks passed</span></div>
+   <h3>${p.title}</h3><p class="where">${p.place}${p.sample?'<span class="tag-sample">Sample</span>':''}</p>
+   <div class="facts"><span class="price">${inr(p.price)}</span><span class="size">${p.size}</span></div>
+   <span class="open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>`).join('')
+  :`<div class="empty"><h3>Nothing here yet for “${q.value}”</h3><p>Tell us what you're looking for and we'll search our verified network for you.</p><p style="margin-top:16px"><a class="btn btn-primary" target="_blank" rel="noopener" href="${wa('Hi Thorana Estates, I am looking for property in '+q.value+'.')}">Ask on WhatsApp</a></p></div>`;
+ const swap=()=>{grid.innerHTML=html; if(anim){grid.classList.remove('in');void grid.offsetWidth;requestAnimationFrame(()=>grid.classList.add('in'))}};
+ swap();
+}
+render(false);
+new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){grid.classList.add('in');o.disconnect()}})},{threshold:.15}).observe(grid);
+
+const dlg=document.getElementById('detail');
+grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openDetail(+c.dataset.id)});
+function openDetail(id){
+ const p=P.find(x=>x.id===id);
+ const fee=Math.round(p.price*0.02), gov=p.kind==='Dubai'?Math.round(p.price*0.04):Math.round(p.price*0.075);
+ dlg.innerHTML=`<button class="d-close" aria-label="Close" onclick="document.getElementById('detail').close()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+ <div class="d-grid"><div class="d-media"><div class="arch">${media(p)}</div><div class="d-cap"><svg viewBox="0 0 120 120" aria-hidden="true"><polygon points="60,4 69,13 60,22 51,13" fill="#EF5F18"></polygon><rect x="18" y="24" width="84" height="8" rx="1" fill="#FBF7F2"></rect><rect x="22" y="32" width="18" height="6" fill="#FBF7F2"></rect><rect x="80" y="32" width="18" height="6" fill="#FBF7F2"></rect><rect x="26" y="38" width="10" height="68" fill="#FBF7F2"></rect><rect x="84" y="38" width="10" height="68" fill="#FBF7F2"></rect><path d="M36 70 C36 50 46 42 60 40 C74 42 84 50 84 70" fill="none" stroke="#FBF7F2" stroke-width="5" stroke-linecap="round"></path><rect x="20" y="106" width="22" height="8" fill="#FBF7F2"></rect><rect x="78" y="106" width="22" height="8" fill="#FBF7F2"></rect><path d="M40 86 Q60 78 80 86" fill="none" stroke="#EF5F18" stroke-width="3.5" stroke-linecap="round"></path><path d="M40 97 Q60 90 80 97" fill="none" stroke="#EF5F18" stroke-width="3.5" stroke-linecap="round"></path></svg><p><b>Verified by Thorana</b><span>12 of 12 checks passed. Report signed by our lawyer.</span></p></div></div>
+ <div class="d-body">
+  <span class="d-kind">${p.kind}${p.sample?' · Sample listing':''}</span>
+  <h3 id="d-title">${p.title}</h3><p class="d-where">${p.place} · ${p.size} · ${p.approval}</p>
+  <div class="d-highlights">${p.hl.map(h=>`<span>${h}</span>`).join('')}</div>
+  <div class="quote"><h4>Open-book quote</h4>
+   <div class="row"><span>Owner's price</span><span>${full(p.price)}</span></div>
+   <div class="row"><span>Thorana fee</span><span>${full(fee)}</span></div>
+   <div class="row"><span>${p.kind==='Dubai'?'Dubai Land Department fee (est.)':'Stamp duty and registration (est.)'}</span><span>${full(gov)}</span></div>
+   <div class="row total"><span>You pay in total</span><span>${full(p.price+fee+gov)}</span></div>
+   <small>Held for 7 days once you receive your quote. Show it to your own lawyer.</small></div>
+  <div class="checks"><h4>Verification report</h4><ul>${CHECKS.map((c,i)=>`<li style="--i:${i}"><i>✓</i>${c}</li>`).join('')}</ul></div>
+  <div class="d-ctas">
+   <a class="btn btn-primary" target="_blank" rel="noopener" href="${wa(`Hi Thorana Estates, I'd like to book a site visit for "${p.title}" in ${p.place}.`)}">Book a site visit</a>
+   <a class="btn btn-ghost" target="_blank" rel="noopener" href="${wa(`Hi Thorana Estates, please send me the verification report for "${p.title}" in ${p.place}.`)}">Get the full report</a>
+  </div>
+  <p class="d-promise">No pressure, no "today only" offers. You see everything before you pay anything.</p>
+ </div></div>`;
+ dlg.showModal();
+}
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+document.getElementById('checkForm').addEventListener('submit',e=>{
+ e.preventDefault(); const f=new FormData(e.target);
+ const msg=`Hi Thorana Estates, I'd like a free land check.\nName: ${f.get('name')}\nProperty: ${f.get('place')}\nSurvey/plot no: ${f.get('survey')||'-'}\nQuestion: ${f.get('need')}`;
+ window.open(wa(msg),'_blank','noopener');
+});
+
+
+// scroll reveal + counters + timeline
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');io.unobserve(el);
+ const b=el.querySelector&&el.querySelector('[data-count]');if(b){const end=+b.dataset.count,pre=b.dataset.prefix||'',t0=performance.now(),d=1600;
+  const step=t=>{const k=Math.min(1,(t-t0)/d),v=Math.round(end*(1-Math.pow(1-k,3)));b.textContent=pre+v+(el.dataset.plus&&k===1?'+':'');if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}}),{threshold:.2});
+document.querySelectorAll('.rv,.timeline').forEach((el,i)=>{el.style.transitionDelay=el.classList.contains('step')||el.classList.contains('stat')?((i%5)*90)+'ms':'';io.observe(el)});
+// gentle 3D tilt on the hero gateway
+const gate=document.getElementById('gate');
+if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ document.querySelector('.hero').addEventListener('mousemove',e=>{const r=gate.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;gate.style.transform=`perspective(1000px) rotateY(${x*8}deg) rotateX(${-y*6}deg)`});
+ document.querySelector('.hero').addEventListener('mouseleave',()=>gate.style.transform='');
+}
+
+const hdr=document.getElementById('top');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>8),{passive:true});
+addEventListener('load',()=>setTimeout(()=>document.getElementById('gate').classList.add('opened'),150));
+</script>
+</body>
+</html>
