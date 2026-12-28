@@ -272,6 +272,25 @@ dialog[open] .checks li{animation:tick .45s ease forwards;animation-delay:calc(v
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.grid.reveal .card,.checks li,.float{opacity:1!important;transform:none!important}.door{display:none}}
+
+/* orange hover + moving arrow */
+.arr{display:inline-grid;place-items:center;width:30px;height:30px;flex:none;border-radius:50%;background:rgba(239,95,24,.12);color:var(--o2);transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,color .3s}
+.arr svg{width:16px;height:16px}
+.btn .arr{width:24px;height:24px;background:rgba(239,95,24,.14)}
+.dist{position:relative;overflow:hidden;isolation:isolate}
+.dist::after,.btn-line::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:linear-gradient(120deg,#FFB070,#FF8A4C 35%,#EF5F18 70%,#D9500F);opacity:0;transition:opacity .35s}
+.dist .dr{display:flex;align-items:center;gap:10px}
+.dist:hover{transform:translateY(-3px);box-shadow:0 18px 40px -14px rgba(239,95,24,.65)}
+.dist:hover::after,.btn-line:hover::after{opacity:1}
+.dist:hover b,.dist:hover span,.dist:hover em{color:#fff}
+.dist:hover .arr,.btn-line:hover .arr,.card:hover .arr{transform:translateX(6px);background:#fff;color:var(--o2)}
+.btn-line{position:relative;overflow:hidden;isolation:isolate}
+.btn-line:hover{color:#fff;box-shadow:0 12px 34px -10px rgba(239,95,24,.7)}
+.card .facts .arr{margin-left:10px}
+.card:hover .arr{background:linear-gradient(135deg,#FF8A4C,#EF5F18);color:#fff;box-shadow:0 0 18px -2px rgba(239,95,24,.7)}
+.chip:hover{color:var(--o2);background:rgba(255,176,112,.22);box-shadow:inset 0 0 0 1px rgba(239,95,24,.45)}
+.card:hover{background:linear-gradient(180deg,#FFF6EF,#FFE3CF)}
+@media(prefers-reduced-motion:reduce){.arr{transition:none}}
 </style>
 </head>
 <body>
@@ -399,7 +418,7 @@ dialog[open] .checks li{animation:tick .45s ease forwards;animation-delay:calc(v
 </footer>
 
 <a class="wa" href="WA_LINK" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.6 11.6 0 0 1-4.5-4c-.3-.5-1.1-1.6-1.1-3s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l1-1.2c.2-.3.5-.2.7-.1l2 1c.3.1.5.2.6.3 0 .2 0 .8-.1 1.2Z"/></svg></a>
-<nav class="mbar"><a class="btn btn-glow" href="WA_LINK" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-line" href="#check">Free check</a></nav>
+<nav class="mbar"><a class="btn btn-glow" href="WA_LINK" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-line" href="#check">Free check<i class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></nav>
 <dialog id="detail" aria-labelledby="d-title"></dialog>
 
 <script>
@@ -427,7 +446,7 @@ document.getElementById('ticker').innerHTML=[...T,...T].map(([b,s])=>`<div class
  edges.forEach(([a,b])=>{const A=DIST[a],Bn=DIST[b];s+=`<path class="link" d="M${A.x} ${A.y} Q ${(A.x+Bn.x)/2} ${(A.y+Bn.y)/2-30} ${Bn.x} ${Bn.y}"/>`});
  DIST.forEach((d,i)=>{const r=d.hub?9:6;s+=`<g class="node ${d.hub?'hub':''}" data-d="${d.n}" tabindex="0"><circle class="pulse" cx="${d.x}" cy="${d.y}" r="${r+2}" style="animation-delay:${i*.3}s"/><circle class="core" cx="${d.x}" cy="${d.y}" r="${r}"/><text x="${d.x+14}" y="${d.y+5}">${d.n}</text></g>`});
  document.getElementById('net').innerHTML=s+'</svg>';})();
-document.getElementById('districts').innerHTML=DIST.map(d=>`<button class="dist rv" data-d="${d.n}"><span><b>${d.n}</b><span lang="te">${d.te}</span></span><em>${cnt(d.n)?cnt(d.n)+' listed':'Coming soon'}</em></button>`).join('');
+document.getElementById('districts').innerHTML=DIST.map(d=>`<button class="dist rv" data-d="${d.n}"><span><b>${d.n}</b><span lang="te">${d.te}</span></span><span class="dr"><em>${cnt(d.n)?cnt(d.n)+' listed':'Soon'}</em><i class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></span></button>`).join('');
 document.getElementById('footD').innerHTML=DIST.slice(0,6).map(d=>`<li><a href="#properties" data-d="${d.n}">${d.n}</a></li>`).join('');
 const opts=DIST.map(d=>`<option>${d.n}</option>`).join('');
 document.getElementById('f-dist').insertAdjacentHTML('beforeend',opts);
@@ -444,7 +463,7 @@ function drawChips(){
 const media=p=>`<img src="${B+p.img}" alt="${p.title}, ${p.place} (AI preview photo)" loading="lazy">`;
 function render(){
  const L=P.filter(p=>(curD==='All'||p.dist===curD)&&(curK==='All'||p.kind===curK));
- grid.innerHTML=L.length?L.map((p,i)=>`<button class="card" data-id="${p.id}" style="--d:${i*70}ms" aria-label="${p.title}, ${p.place}, ${inr(p.price)}"><div class="media">${media(p)}<span class="vbadge"><i>✓</i>12/12 checks passed</span></div><h3>${p.title}</h3><p class="where">${p.place}<span class="tag">Sample</span></p><div class="facts"><span class="price">${inr(p.price)}</span><span class="size">${p.size}</span></div></button>`).join('')
+ grid.innerHTML=L.length?L.map((p,i)=>`<button class="card" data-id="${p.id}" style="--d:${i*70}ms" aria-label="${p.title}, ${p.place}, ${inr(p.price)}"><div class="media">${media(p)}<span class="vbadge"><i>✓</i>12/12 checks passed</span></div><h3>${p.title}</h3><p class="where">${p.place}<span class="tag">Sample</span></p><div class="facts"><span class="price">${inr(p.price)}</span><span class="size">${p.size}</span><i class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div></button>`).join('')
  :`<div class="empty"><h3>Coming soon in ${curD}</h3><p class="sub">Tell us what you need.</p><p style="margin-top:18px"><a class="btn btn-glow" target="_blank" rel="noopener" href="${wa('Hi Thorana Estates, I am looking for property in '+curD+'.')}">Ask on WhatsApp</a></p></div>`;
  grid.classList.remove('in');void grid.offsetWidth;requestAnimationFrame(()=>grid.classList.add('in'));}
 function go(d,k){if(d)curD=d;if(k)curK=k;drawChips();render();document.getElementById('properties').scrollIntoView({behavior:'smooth'});}
@@ -463,7 +482,7 @@ grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return
  <div class="hl">${p.hl.map(h=>`<span>${h}</span>`).join('')}</div>
  <div class="quote"><div class="row"><span>Owner's price</span><span>${full(p.price)}</span></div><div class="row"><span>Thorana fee</span><span>${full(fee)}</span></div><div class="row"><span>Govt charges (est.)</span><span>${full(gov)}</span></div><div class="row total"><span>Total</span><span>${full(p.price+fee+gov)}</span></div><small>Held for 7 days.</small></div>
  <ul class="checks">${CHECKS.map((c,i)=>`<li style="--i:${i}"><i>✓</i>${c}</li>`).join('')}</ul>
- <div class="d-ctas"><a class="btn btn-glow" target="_blank" rel="noopener" href="${wa(`Hi Thorana Estates, I'd like a site visit for "${p.title}", ${p.place}.`)}">Book a site visit</a><a class="btn btn-line" target="_blank" rel="noopener" href="${wa(`Hi Thorana Estates, please send the report for "${p.title}", ${p.place}.`)}">Get the report</a></div></div></div>`;
+ <div class="d-ctas"><a class="btn btn-glow" target="_blank" rel="noopener" href="${wa(`Hi Thorana Estates, I'd like a site visit for "${p.title}", ${p.place}.`)}">Book a site visit</a><a class="btn btn-line" target="_blank" rel="noopener" href="${wa(`Hi Thorana Estates, please send the report for "${p.title}", ${p.place}.`)}">Get the report<i class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div></div></div>`;
  dlg.showModal();});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 document.getElementById('checkForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);window.open(wa(`Hi Thorana Estates, free land check please.\nName: ${f.get('name')}\nDistrict: ${f.get('dist')}\nPlace: ${f.get('place')}`),'_blank','noopener')});
