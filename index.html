@@ -318,7 +318,7 @@ dialog[open] .checks li{animation:tick .45s ease forwards;animation-delay:calc(v
     <label><span>Type</span><select id="f-kind"><option value="All">Any property</option><option>Plot</option><option>Farm land</option><option>Home</option><option>Commercial</option></select></label>
     <button class="btn btn-glow" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search</button>
    </form>
-   <div class="trust-row"><span>12 legal checks</span><span>Every paper shown</span><span>No hidden fees</span></div>
+   <div class="trust-row"><span>12 legal checks</span><span>Every paper shown</span><span>Zero commission</span></div>
   </div>
   <div class="gate" id="gate" aria-hidden="true">
    <div class="halo"></div><div class="ring"></div><span class="crest"></span>
@@ -357,7 +357,7 @@ dialog[open] .checks li{animation:tick .45s ease forwards;animation-delay:calc(v
   <p class="sub rv">Come, sit. Ask us anything. Take your time.</p>
   <div class="why">
    <div class="wcard rv"><div class="ic">🛡️</div><h3>Verified first</h3><p>12 checks. Every paper shown to you.</p></div>
-   <div class="wcard rv"><div class="ic">₹</div><h3>Open pricing</h3><p>Owner's price + our fee. Nothing hidden.</p></div>
+   <div class="wcard rv"><div class="ic">₹</div><h3>Open pricing</h3><p>Zero commission. Every cost on one page.</p></div>
    <div class="wcard rv"><div class="ic">🤝</div><h3>With you after</h3><p>Mutation, updates, resale.</p></div>
   </div>
  </div>
@@ -441,7 +441,7 @@ const full=n=>'₹'+Math.round(n).toLocaleString('en-IN');
 const cnt=d=>P.filter(p=>p.dist===d).length;
 
 // ticker
-const T=[['₹2000 Cr+','trusted land value'],['Since 1999','our story on this land'],['12','legal checks per property'],['8','districts covered'],['₹0','hidden fees'],['100%','papers shown before you pay']];
+const T=[['₹2000 Cr+','trusted land value'],['Since 1999','our story on this land'],['12','legal checks per property'],['8','districts covered'],['₹0','commission'],['100%','papers shown before you pay']];
 document.getElementById('ticker').innerHTML=[...T,...T].map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
 
 // network map
@@ -480,11 +480,11 @@ drawChips();render();
 // detail
 const dlg=document.getElementById('detail');
 grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;const p=P.find(x=>x.id==c.dataset.id);
- const fee=Math.round(p.price*.02),gov=Math.round(p.price*(p.dist==='Dubai'?.04:.075));
+ const gov=Math.round(p.price*(p.dist==='Dubai'?.04:.075));
  dlg.innerHTML=`<button class="d-close" aria-label="Close" onclick="this.closest('dialog').close()">✕</button><div class="d-grid"><div class="d-media"><div class="media">${media(p)}</div></div><div class="d-body">
  <span class="d-kind">${p.kind} · Sample listing</span><h3 id="d-title">${p.title}</h3><p class="d-where">${p.place} · ${p.size}</p>
  <div class="hl">${p.hl.map(h=>`<span>${h}</span>`).join('')}</div>
- <div class="quote"><div class="row"><span>Owner's price</span><span>${full(p.price)}</span></div><div class="row"><span>Thorana fee</span><span>${full(fee)}</span></div><div class="row"><span>Govt charges (est.)</span><span>${full(gov)}</span></div><div class="row total"><span>Total</span><span>${full(p.price+fee+gov)}</span></div><small>Held for 7 days.</small></div>
+ <div class="quote"><div class="row"><span>Property price</span><span>${full(p.price)}</span></div><div class="row"><span>Thorana commission</span><span>₹0</span></div><div class="row"><span>Govt charges (est.)</span><span>${full(gov)}</span></div><div class="row total"><span>Total</span><span>${full(p.price+gov)}</span></div><small>Held for 7 days.</small></div>
  <h4 class="c-head">What we check on every property</h4>
  <ul class="checks">${CHECKS.map((c,i)=>`<li style="--i:${i}"><i>✓</i>${c}</li>`).join('')}</ul>
  <div class="d-ctas"><a class="btn btn-glow" target="_blank" rel="noopener" href="${wa(`Hi Thorana Estates, I'd like a site visit for "${p.title}", ${p.place}.`)}">Book a site visit</a><a class="btn btn-line" target="_blank" rel="noopener" href="${wa(`Hi Thorana Estates, please send the report for "${p.title}", ${p.place}.`)}">Get the report<i class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div></div></div>`;
