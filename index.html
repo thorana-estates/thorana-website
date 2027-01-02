@@ -291,6 +291,9 @@ dialog[open] .checks li{animation:tick .45s ease forwards;animation-delay:calc(v
 .chip:hover{color:var(--o2);background:rgba(255,176,112,.22);box-shadow:inset 0 0 0 1px rgba(239,95,24,.45)}
 .card:hover{background:linear-gradient(180deg,#FFF6EF,#FFE3CF)}
 @media(prefers-reduced-motion:reduce){.arr{transition:none}}
+.c-head{font-size:15px;font-weight:600;margin:22px 0 10px}
+.brand small,.nav .btn{white-space:nowrap}
+@media(max-width:480px){.nav{gap:10px}.nav .brand{gap:9px}.nav .brand svg{width:32px;height:32px}.nav .brand b{font-size:18px;letter-spacing:.12em}.nav .brand small{font-size:10px;letter-spacing:.06em}.nav .btn{padding:11px 14px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -315,13 +318,13 @@ dialog[open] .checks li{animation:tick .45s ease forwards;animation-delay:calc(v
     <label><span>Type</span><select id="f-kind"><option value="All">Any property</option><option>Plot</option><option>Farm land</option><option>Home</option><option>Commercial</option></select></label>
     <button class="btn btn-glow" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search</button>
    </form>
-   <div class="trust-row"><span>12 legal checks</span><span>Lawyer-signed</span><span>No hidden fees</span></div>
+   <div class="trust-row"><span>12 legal checks</span><span>Every paper shown</span><span>No hidden fees</span></div>
   </div>
   <div class="gate" id="gate" aria-hidden="true">
    <div class="halo"></div><div class="ring"></div><span class="crest"></span>
    <div class="frame"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3EfGSKbN0Ql0da6rQ9DyrgmfqVx/hf_20261221_115358_72ad648d-1e02-40d4-8ccf-58f377f4554a.81022e6bd4da2b019af7aace17332158fb2b54da68df395bfc84cc65764404cc.png" alt=""><div class="door l"></div><div class="door r"></div></div>
-   <div class="float f1"><span class="ic">✓</span><span><b>Title verified</b><span>30-year EC · lawyer signed</span></span></div>
-   <div class="float f2"><span class="ic">₹</span><span><b>₹1000 Cr+</b><span>trusted land value</span></span></div>
+   <div class="float f1"><span class="ic">✓</span><span><b>Title verified</b><span>every paper shown to you</span></span></div>
+   <div class="float f2"><span class="ic">₹</span><span><b>₹2000 Cr+</b><span>trusted land value</span></span></div>
   </div>
  </div>
  <div class="ticker" aria-label="Thorana in numbers"><div class="track" id="ticker"></div></div>
@@ -351,8 +354,9 @@ dialog[open] .checks li{animation:tick .45s ease forwards;animation-delay:calc(v
 <section class="sec">
  <div class="wrap">
   <h2 class="rv">Why families trust Thorana</h2>
+  <p class="sub rv">Come, sit. Ask us anything. Take your time.</p>
   <div class="why">
-   <div class="wcard rv"><div class="ic">🛡️</div><h3>Verified first</h3><p>30 years of records. Lawyer-signed.</p></div>
+   <div class="wcard rv"><div class="ic">🛡️</div><h3>Verified first</h3><p>12 checks. Every paper shown to you.</p></div>
    <div class="wcard rv"><div class="ic">₹</div><h3>Open pricing</h3><p>Owner's price + our fee. Nothing hidden.</p></div>
    <div class="wcard rv"><div class="ic">🤝</div><h3>With you after</h3><p>Mutation, updates, resale.</p></div>
   </div>
@@ -376,10 +380,10 @@ dialog[open] .checks li{animation:tick .45s ease forwards;animation-delay:calc(v
  <div class="wrap story">
   <div class="photo rv"><img src="founders.jpg" alt="The Thorana Estates founders" loading="lazy"></div>
   <div>
-   <h2 class="rv">Two generations. One standard.</h2>
-   <p class="sub rv">Since 1999, my father has walked Telangana's land. Thorana shares what he knows, openly.</p>
-   <blockquote class="rv">“My father knows every acre. I make sure you see what he sees.”</blockquote>
-   <div class="timeline rv"><div><b>1999</b><span>Starts in Warangal</span></div><div><b>Since</b><span>Ventures across Telangana</span></div><div><b>2026</b><span>Thorana Estates</span></div></div>
+   <h2 class="rv">Two engineers. One standard.</h2>
+   <p class="sub rv">Rithvik's family has worked with Telangana land since 1999. In 2026, he and Rahul started Thorana to make buying land open and simple for everyone.</p>
+   <blockquote class="rv">“Before you pay anything, we make sure you see everything we see.”</blockquote>
+   <div class="timeline rv"><div><b>1999</b><span>The family starts in land</span></div><div><b>Since</b><span>Ventures across Telangana</span></div><div><b>2026</b><span>Thorana Estates</span></div></div>
    <div class="founders"><div class="founder rv"><b>Rithvik</b><span>Co-founder · NIT Karnataka</span></div><div class="founder rv"><b>Rahul</b><span>Co-founder · IIT Patna</span></div></div>
   </div>
  </div>
@@ -431,13 +435,13 @@ const DIST=[
  {n:'Hyderabad',te:'హైదరాబాద్',x:205,y:300,hub:1},{n:'Warangal',te:'వరంగల్',x:345,y:225},{n:'Karimnagar',te:'కరీంనగర్',x:290,y:150},
  {n:'Khammam',te:'ఖమ్మం',x:420,y:315},{n:'Nizamabad',te:'నిజామాబాద్',x:160,y:120},{n:'Nalgonda',te:'నల్గొండ',x:300,y:355},
  {n:'Adilabad',te:'ఆదిలాబాద్',x:215,y:40},{n:'Mahbubnagar',te:'మహబూబ్‌నగర్',x:150,y:405}];
-const CHECKS=['30-year EC','Land record (Bhu Bharati)','Link documents','Layout approval','Survey & boundary','Mutation status','Court search','Tax & dues','Road access','No loans','Seller ID','Lawyer sign-off'];
+const CHECKS=['Past ownership','Land record (Bhu Bharati)','Link documents','Layout approval','Survey & boundary','Mutation status','Court search','Tax & dues','Road access','No loans','Seller ID','Final paper review'];
 const inr=n=>n>=1e7?'₹'+(n/1e7).toFixed(2).replace(/\.?0+$/,'')+' Cr':'₹'+(n/1e5).toFixed(1).replace(/\.0$/,'')+' L';
 const full=n=>'₹'+Math.round(n).toLocaleString('en-IN');
 const cnt=d=>P.filter(p=>p.dist===d).length;
 
 // ticker
-const T=[['₹1000 Cr+','trusted land value'],['27+','years on the ground'],['12','legal checks per property'],['8','districts covered'],['₹0','hidden fees'],['100%','lawyer-signed reports']];
+const T=[['₹2000 Cr+','trusted land value'],['Since 1999','our story on this land'],['12','legal checks per property'],['8','districts covered'],['₹0','hidden fees'],['100%','papers shown before you pay']];
 document.getElementById('ticker').innerHTML=[...T,...T].map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
 
 // network map
@@ -463,7 +467,7 @@ function drawChips(){
 const media=p=>`<img src="${B+p.img}" alt="${p.title}, ${p.place} (AI preview photo)" loading="lazy">`;
 function render(){
  const L=P.filter(p=>(curD==='All'||p.dist===curD)&&(curK==='All'||p.kind===curK));
- grid.innerHTML=L.length?L.map((p,i)=>`<button class="card" data-id="${p.id}" style="--d:${i*70}ms" aria-label="${p.title}, ${p.place}, ${inr(p.price)}"><div class="media">${media(p)}<span class="vbadge"><i>✓</i>12/12 checks passed</span></div><h3>${p.title}</h3><p class="where">${p.place}<span class="tag">Sample</span></p><div class="facts"><span class="price">${inr(p.price)}</span><span class="size">${p.size}</span><i class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div></button>`).join('')
+ grid.innerHTML=L.length?L.map((p,i)=>`<button class="card" data-id="${p.id}" style="--d:${i*70}ms" aria-label="${p.title}, ${p.place}, ${inr(p.price)}"><div class="media">${media(p)}</div><h3>${p.title}</h3><p class="where">${p.place}<span class="tag">Sample</span></p><div class="facts"><span class="price">${inr(p.price)}</span><span class="size">${p.size}</span><i class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div></button>`).join('')
  :`<div class="empty"><h3>Coming soon in ${curD}</h3><p class="sub">Tell us what you need.</p><p style="margin-top:18px"><a class="btn btn-glow" target="_blank" rel="noopener" href="${wa('Hi Thorana Estates, I am looking for property in '+curD+'.')}">Ask on WhatsApp</a></p></div>`;
  grid.classList.remove('in');void grid.offsetWidth;requestAnimationFrame(()=>grid.classList.add('in'));}
 function go(d,k){if(d)curD=d;if(k)curK=k;drawChips();render();document.getElementById('properties').scrollIntoView({behavior:'smooth'});}
@@ -481,6 +485,7 @@ grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return
  <span class="d-kind">${p.kind} · Sample listing</span><h3 id="d-title">${p.title}</h3><p class="d-where">${p.place} · ${p.size}</p>
  <div class="hl">${p.hl.map(h=>`<span>${h}</span>`).join('')}</div>
  <div class="quote"><div class="row"><span>Owner's price</span><span>${full(p.price)}</span></div><div class="row"><span>Thorana fee</span><span>${full(fee)}</span></div><div class="row"><span>Govt charges (est.)</span><span>${full(gov)}</span></div><div class="row total"><span>Total</span><span>${full(p.price+fee+gov)}</span></div><small>Held for 7 days.</small></div>
+ <h4 class="c-head">What we check on every property</h4>
  <ul class="checks">${CHECKS.map((c,i)=>`<li style="--i:${i}"><i>✓</i>${c}</li>`).join('')}</ul>
  <div class="d-ctas"><a class="btn btn-glow" target="_blank" rel="noopener" href="${wa(`Hi Thorana Estates, I'd like a site visit for "${p.title}", ${p.place}.`)}">Book a site visit</a><a class="btn btn-line" target="_blank" rel="noopener" href="${wa(`Hi Thorana Estates, please send the report for "${p.title}", ${p.place}.`)}">Get the report<i class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div></div></div>`;
  dlg.showModal();});
